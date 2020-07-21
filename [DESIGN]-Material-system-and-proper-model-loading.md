@@ -2,7 +2,7 @@
 ### **Agreements** 
 **Model** is a group of meshes. 
 
-**Mesh** is group of vertex.
+**Mesh** is a group of the vertex.
 ***
 # **Vision**
 ## **Model Loading**
@@ -52,12 +52,12 @@ Shader pipeline is a full set of shaders. It is can store in a separate XML file
 **Shader Pipeline XML format:**
 ```
 <ShaderPipeline>
-    <ShaderSetup type="vertex" path="shaders\default.vrx">
-    <ShaderSetup type="fragment" path="shaders\default.frag">
-    <UniformSetup>
+    <Shader path="shaders\default.vrx">
+    <Shader path="shaders\default.frag">
+    <UniformPreset>
         <Uniform name="reflection" type="float" value="0.25"/> 
         <Uniform name="shines" type="float" value="1.2"/>  
         <Uniform name="color" type="vec3" value="0.1;0.5;0.2"/>     
-    <UniformSetup/>
+    <UniformPreset/>
 <ShaderPipeline/>
 ```
